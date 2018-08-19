@@ -14,3 +14,20 @@ In this section, please include references and links to use of the checklist wit
 ## References and Related Work
 
 In this section, include links to related work on data and ethics that may be useful for people tackling the checklist items. These references can help people to understand what the checklist items mean in places where terminology may be unfamiliar.
+
+### Other checklists
+ - [Of oaths and checklists](https://www.oreilly.com/ideas/of-oaths-and-checklists) - The article that sparked this idea, and where many of the items come from 
+ - [An Ethical Checklist for Data Scientists, DSSG at University of Chicago](https://dssg.uchicago.edu/2015/09/18/an-ethical-checklist-for-data-science/)
+ - [ ]()
+
+### General Articles and Posts
+ - ["A Code of Ethics for Data Science", DJ Patil](https://medium.com/@dpatil/a-code-of-ethics-for-data-science-cda27d1fac1)
+ - [The series of O'Reilly Articles on Data Ethics](https://www.oreilly.com/tags/data-ethics)
+ - ["To work for society, data scientists need a hippocratic oath with teeth"](https://www.wired.co.uk/article/data-ai-ethics-hippocratic-oath-cathy-o-neil-weapons-of-math-destruction)
+### References
+ - [UK Government Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework)
+
+### Courses
+ - [Ethics and Law in Data and Analytics on EdX](https://www.edx.org/course/ethics-and-law-in-data-and-analytics)
+ - [Data Science Ethics on EdX](https://www.edx.org/course/data-science-ethics)
+ - [Data Science Ethics on Coursera](https://www.coursera.org/learn/data-science-ethics)

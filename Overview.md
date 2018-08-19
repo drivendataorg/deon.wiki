@@ -1,5 +1,3 @@
-Welcome to the ethics-checklist wiki!
-
 The wiki is a place for the community to reflect on the items in the checklist, reference related content, and show how it gets used in practice.
 
 **Note: The wiki is not strongly moderated and reflects only the views of contributors. The wiki is a place for content that is related to ethics that does not fit directly with inclusion in the core tool.**

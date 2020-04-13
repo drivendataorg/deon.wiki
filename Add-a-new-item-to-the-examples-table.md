@@ -2,6 +2,12 @@ Did you read an interesting article about a time where data ethics went awry? Su
 
 **Instructions**
 
+You will need to clone the repository in order to contribute. Python 3.6+ and GNU Make are the prerequisites.
+ - `git clone https://github.com/drivendataorg/deon`
+ - `pip install -r dev-requirements.txt`
+
+Now you are ready to update and add the example.
+
 - Use the [examples table](https://deon.drivendata.org/examples/) to determine the checklist item to which your article applies.
 - In `deon/assets/examples_of_ethical_issues.yml`, locate the section for the relevant checklist item. Each checklist item corresponds to a specific `line_id` (e.g. "Informed Consent" is `A.1`).
 - Create a new bullet in the `links` section for that line ID, following the format of other examples.

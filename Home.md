@@ -1,4 +1,4 @@
-## Contents:
+## Contents
 
  - Home page / overview
  - [Community contributed examples of where things have gone wrong](https://github.com/drivendataorg/deon/wiki/Community-contributed-examples)

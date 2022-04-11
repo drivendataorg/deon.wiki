@@ -2,7 +2,6 @@
 
  - Home page / overview
  - [Community contributed examples of where things have gone wrong](https://github.com/drivendataorg/deon/wiki/Community-contributed-examples)
- - [Contribution instructions for adding an example to deon.drivendata.org](https://github.com/drivendataorg/deon/wiki/Add-a-new-item-to-the-examples-table)
 
 The wiki is a place for the community to reflect on the items in the checklist, reference related content, and show how it gets used in practice.
 

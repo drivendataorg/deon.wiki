@@ -30,7 +30,7 @@ Please add examples below!
 
 | Title / Link | Example | Checklist items |
 | ---- | --- | --- |
-| [Rotterdam Welfare Fraud Prediction](https://www.lighthousereports.com/suspicion-machines-methodology/) | Rotterdam's model for predicting risk of welfare fraud appears to systematically generate suspicion of vulnerable groups. | D.1 Proxy discrimination |
+| [Rotterdam Welfare Fraud Prediction](https://www.lighthousereports.com/suspicion-machines-methodology/) | Rotterdam's model for predicting risk of welfare fraud appears to systematically generate suspicion of vulnerable groups, including variables related to Dutch language skills which may be a proxy for ethnicity. | D.1 Proxy discrimination |
 
 
 ## [E. Modeling](https://deon.drivendata.org/#e-deployment)

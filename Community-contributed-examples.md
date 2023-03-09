@@ -30,6 +30,7 @@ Please add examples below!
 
 | Title / Link | Example | Checklist items |
 | ---- | --- | --- |
+| [Rotterdam Welfare Fraud Prediction](https://www.lighthousereports.com/suspicion-machines-methodology/) | Rotterdam's model for predicting risk of welfare fraud appears to systematically generate suspicion of vulnerable groups. | D.1 Proxy discrimination |
 
 
 ## [E. Modeling](https://deon.drivendata.org/#e-deployment)

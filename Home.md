@@ -32,6 +32,6 @@ In this section, include links to related work on data and ethics that may be us
  - [UK Government Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework)
 
 ### Courses
- - [Ethics and Law in Data and Analytics on EdX](https://www.edx.org/course/ethics-and-law-in-data-and-analytics)
+ - [Ethics and Law in Data and Analytics on LinkedIn Learning](https://www.linkedin.com/learning/ethics-and-law-in-data-analytics)
  - [Data Science Ethics on EdX](https://www.edx.org/course/data-science-ethics)
  - [Data Science Ethics on Coursera](https://www.coursera.org/learn/data-science-ethics)
